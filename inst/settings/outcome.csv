@@ -1,0 +1,2 @@
+outcome_id,outcome_name,type,outcome_value,description,concept_id,excluded_concept_id,plausible_lower,plausible_upper
+1,ldlAt1Year,lab,,"All LDL measurements on/after cohort_start_date; episode identified by cohort_definition_id, subject_id, cohort_start_date",3028437,,4,773

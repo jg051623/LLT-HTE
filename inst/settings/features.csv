@@ -1,0 +1,22 @@
+covariate_id,covariate_name,type,covariate_value,description,concept_id,excluded_concept_id,plausible_lower,plausible_upper
+1,sex,category,1,female,8532,,,
+2,age,continuous,,,,,,
+3,height,continuous,,,3036277,,60,225
+4,weight,continuous,,,3025315,,40,350
+5,priorMi,category,1,,4329847;314666,,,
+6,priorPci,category,1,,4006788;4264286;4283892;4337738;44789455,,,
+7,priorCabg,category,1,,4168831;4336464,,,
+8,priorStroke,category,1,ischemic stroke,381316;443454,,,
+9,priorCkd,category,1,,46271022,,,
+10,pad,category,1,,3654996,,,
+11,htn,category,1,,316866,45757356;45757139;4057978;4062552;45757140;4057979,,
+12,dm,category,1,,201820,4058243,,
+13,priorStatin,category,1,any statin in day -365 to -1 (binary),"715821,715844,715858,715859,715860,715861,947900,947941,1123623,1501780,1501791,1502051,1510813,1539403,1545958,1549686,1551860,1588653,1588687,1592085,21601856,21601857,21601858,21601859,21601860,21601862,21601863,21601900,21601901,21601902,21601904,21601905,21601906,40165636,40251722,43534753,43534775,43534776,43534777,43534778,45893492,45893493,45893500,45893511",,,
+14,priorEzetimibe,category,1,any ezetimibe in day -365 to -1 (binary),21601896;1526476,,,
+15,acs,category,1,,315296;4329847;4215140,314666,,
+17,hdl,lab,,all measurements for cohort subjects,3007070,,8,387
+18,ldl,lab,,all measurements for cohort subjects,3028437,,4,773
+19,tg,lab,,all measurements for cohort subjects,3022192,,9,3543
+20,alt,lab,,,3006923,,0,200
+21,ast,lab,,,3013721,,0,300
+22,hba1c_percent,lab,,,3004410,,3.98,19.99

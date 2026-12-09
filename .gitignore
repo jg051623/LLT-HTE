@@ -53,3 +53,16 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Excel 파일
+RACING_lab.xlsx
+Statin_250514.xlsx
+
+# 압축 파일
+*.zip
+
+# 폴더
+output/
+site-library/
+Data/
+rlearner/

@@ -1,0 +1,24 @@
+covariate_id,covariate_name,type,covariate_value,description,concept_id,excluded_concept_id,plausible_lower,plausible_upper
+1,sex,category,1,female,8532,,,
+2,age,continuous,,,,,,
+3,height,continuous,,,3036277,,60,225
+4,weight,continuous,,,3025315,,30,350
+5,priorMi,category,1,,4329847;314666,,,
+6,priorPci,category,1,,4006788;4264286;4283892;4337738;44789455,,,
+7,priorCabg,category,1,,4168831;4336464,,,
+8,priorStroke,category,1,ischemic stroke,381316;443454,,,
+9,priorCkd,category,1,,46271022,,,
+10,pad,category,1,,3654996,,,
+11,htn,category,1,,316866,45757356;45757139;4057978;4062552;45757140;4057979,,
+12,dm,category,1,,201820,4058243,,
+13,priorStatin,category,1,low intensity; latest statin in day -365 to -1,1539464;1549722;1549723;1551897;1551899;1592113;40175389;40175393,,,
+13,priorStatin,category,2,moderate intensity; latest statin in day -365 to -1,789816;789833;964171;964179;964183;964191;964194;964196;1539465;1539466;1545992;1551898;1551932;1592114;19086163;19103043;19103045;19122208;40095233;40095236;40165244;40165260;40165637;40165641;40165645;40175399;40175403,,,
+13,priorStatin,category,3,high intensity; latest statin in day -365 to -1,789825;789829;1545961;1545994;19102246;19103044;40095239;40165252;40165256,,,
+14,priorEzetimibe,category,1,ezetimibe from selected prior statin date through cohort start date -1,21601896;1526476,,,
+15,acs,category,1,,315296;4329847;4215140,314666,,
+17,hdl,lab,,all measurements for cohort subjects,3007070,,8,387
+18,ldl,lab,,all measurements for cohort subjects,3028437,,4,773
+19,tg,lab,,all measurements for cohort subjects,3022192,,9,3543
+20,alt,lab,,,3006923,,0,200
+21,ast,lab,,,3013721,,0,300
+22,hba1c_percent,lab,,,3004410,,3.98,19.99
